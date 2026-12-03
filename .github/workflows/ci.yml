@@ -38,7 +38,7 @@ jobs:
             symfony: '5.4.*'
             composer: '2.2'
             prefer-lowest: true
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
@@ -88,7 +88,7 @@ jobs:
   # PHPStan + PHP-CS-Fixer + PHPUnit-with-coverage + Codecov upload.
   checks:
     name: Checks
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
