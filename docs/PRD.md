@@ -871,7 +871,7 @@ See docs/architecture.md for system design details.
 
 ## Addendum: Universal Discovery & Trust (v0.2.0)
 
-Originally the plugin required packages to declare `type: ai-agent-skill`. Issue [#42](https://github.com/netresearch/composer-agent-skill-plugin/issues/42) showed this is too restrictive — a library's `type` is already taken by its primary identity (`library`, `symfony-bundle`, `typo3-cms-extension`, etc.), and forcing maintainers to ship a separate companion package for every library that wants to bundle a skill doubles the maintenance surface.
+Originally the plugin required packages to declare `type: ai-agent-skill`. Issue [#42](https://github.com/lufox-digital/composer-agent-skill-plugin/issues/42) showed this is too restrictive — a library's `type` is already taken by its primary identity (`library`, `symfony-bundle`, `typo3-cms-extension`, etc.), and forcing maintainers to ship a separate companion package for every library that wants to bundle a skill doubles the maintenance surface.
 
 ### Discovery change
 
@@ -919,7 +919,7 @@ The plugin registers four Composer commands:
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0.0 | 2025-11-24 | Paul Siedler | Initial PRD from brainstorming session |
-| 1.1.0 | 2026-05-01 | Sebastian Mendel | Universal discovery & trust addendum (issue [#42](https://github.com/netresearch/composer-agent-skill-plugin/issues/42)) |
+| 1.1.0 | 2026-05-01 | Sebastian Mendel | Universal discovery & trust addendum (issue [#42](https://github.com/lufox-digital/composer-agent-skill-plugin/issues/42)) |
 
 ---
 

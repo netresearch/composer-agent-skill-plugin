@@ -2,7 +2,7 @@
 
 A Composer plugin for **AI agent skills** in PHP projects. Skills are **skill dependencies** of your repo: you declare them through **one or more** of the mechanisms below (they are equivalent in the sense that everything flows into the same discovery, trust, and **`AGENTS.md`** pipeline—you may **combine** them). Versioning and publishing differ (semver packages vs pinned git lock), not whether the path is “official.”
 
-[![CI](https://github.com/netresearch/composer-agent-skill-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/composer-agent-skill-plugin/actions/workflows/ci.yml)
+[![CI](https://github.com/lufox-digital/composer-agent-skill-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/composer-agent-skill-plugin/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-164%20passing-success)](tests/)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%2010%20(max)-success)](phpstan.neon)
 [![PHP Version](https://img.shields.io/badge/php-%5E8.4-blue)](composer.json)
@@ -653,9 +653,9 @@ Inspired by [openskills](https://github.com/numman-ali/openskills) - Universal A
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/netresearch/composer-agent-skill-plugin/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/netresearch/composer-agent-skill-plugin/discussions)
+- **Issues**: [GitHub Issues](https://github.com/lufox-digital/composer-agent-skill-plugin/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/lufox-digital/composer-agent-skill-plugin/discussions)
 
 ---
 
-**Made with ❤️ by Netresearch**
+**Made with ❤️ by Lufox**
